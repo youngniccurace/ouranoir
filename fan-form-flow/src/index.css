@@ -134,3 +134,31 @@
 :root { --logo-ring: #D4A762; --logo-ink: #050709; --logo-oura: #8F6526; --logo-spark: #1E9BD7; }
 .dark { --logo-ink: #F4F1EC; --logo-oura: #D4A762; --logo-spark: #5BBEEB; }
 .logo-lockup { display: block; width: 190px; height: 43px; margin: 0 auto; }
+
+/* Reassurance chips under the heading */
+.apply-chips {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .4rem 1.1rem;
+  margin: .75rem 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: .8rem;
+  font-weight: 600;
+  color: #0B6A99;
+}
+.apply-chips li {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+}
+.apply-chips li::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #1E9BD7;
+}
+[data-theme="dark"] .apply-chips { color: #5BBEEB; }
+[data-theme="dark"] .apply-chips li::before { background: #5BBEEB; }

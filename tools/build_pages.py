@@ -21,6 +21,10 @@ import json
 import re
 from pathlib import Path
 
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import service_pages  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = Path(__file__).resolve().parent / "content"
 
@@ -36,7 +40,7 @@ SOCIAL = {                                # TODO: add profile URLs; empty ones a
     "twitter": "",
     "tiktok": "",
 }
-# TODO: registered company name/number and country, e.g. "OuraNoir Ltd · Company No. 12345678 · Nairobi, Kenya".
+# TODO: registered company name/number and country, e.g. "OuraNoir Ltd · Company No. 12345678 · [Country]".
 # Shown in the footer when set - a real, verifiable business is one of the strongest trust signals.
 COMPANY_INFO = ""
 THEME_COLOR = "#050709"
@@ -129,6 +133,15 @@ PAGES = [
     },
 ]
 
+# One page per service (copy and template in tools/service_pages.py)
+for _s in service_pages.SERVICES:
+    PAGES.append({
+        "file": _s["file"], "content": None, "nav": "agencies" if _s["audience"] == "agency" else "services",
+        "path": _s["file"], "title": _s["title"], "description": _s["description"],
+        "priority": "0.7" if _s["audience"] == "agency" else "0.8",
+        "body": service_pages.render(_s), "jsonld": service_pages.jsonld(_s, SITE_URL),
+    })
+
 # The React application form is built separately (fan-form-flow -> apply/) but belongs in the sitemap
 EXTRA_SITEMAP = [("apply/", "0.9")]
 
@@ -191,6 +204,8 @@ def head(page: dict) -> str:
             "sameAs": [u for u in SOCIAL.values() if u],
         }
         jsonld = f'\n        <script type="application/ld+json">{json.dumps(org, ensure_ascii=False)}</script>'
+    for block in page.get("jsonld", []):
+        jsonld += f'\n        <script type="application/ld+json">{json.dumps(block, ensure_ascii=False)}</script>'
     return f"""<!DOCTYPE html>
 <html lang="en" data-palette="blue">
 
@@ -309,10 +324,23 @@ def footer() -> str:
                             <li><a href="apply/" class="footer-apply">Apply now <i class="fas fa-arrow-right"></i></a></li>
                         </ul>
                     </nav>
+                    <nav class="footer-col" aria-label="Services">
+                        <h2>Services</h2>
+                        <ul>
+                            <li><a href="onlyfans-account-management.html">Account management</a></li>
+                            <li><a href="onlyfans-chatting.html">Chatting</a></li>
+                            <li><a href="onlyfans-content-strategy.html">Content strategy</a></li>
+                            <li><a href="onlyfans-marketing.html">Marketing</a></li>
+                            <li><a href="onlyfans-traffic.html">Traffic</a></li>
+                            <li><a href="onlyfans-dmca-protection.html">DMCA &amp; protection</a></li>
+                            <li><a href="service.html">All services</a></li>
+                        </ul>
+                    </nav>
                     <nav class="footer-col" aria-label="Work with us">
                         <h2>Work with us</h2>
                         <ul>
                             <li><a href="agencies.html">For agencies</a></li>
+                            <li><a href="white-label-agency-services.html">White-label (agencies)</a></li>
                             <li><a href="careers.html">Careers: chatters &amp; more</a></li>
                             <li><a href="partnerships.html">Partnerships</a></li>
                             <li><a href="investors.html">Investors</a></li>
@@ -483,6 +511,7 @@ CTAS = {
         </section>
 """,
 }
+CTAS["agencylink"] = CTAS["agency"].replace('href="#enquiry"', 'href="agencies.html#enquiry"')
 CTA_RE = re.compile(r"\{\{cta:([a-z]+)\}\}")
 
 
@@ -564,7 +593,7 @@ def fill_tokens(text: str) -> str:
 
 
 def build_page(page: dict) -> str:
-    body = (CONTENT / f"{page['content']}.html").read_text(encoding="utf-8")
+    body = page["body"] if page.get("body") else (CONTENT / f"{page['content']}.html").read_text(encoding="utf-8")
     doc = head(page) + navbar(page["nav"]) + "\n" + body + "\n" + footer()
     doc = fill_tokens(transform(doc))
     if page.get("absolute"):

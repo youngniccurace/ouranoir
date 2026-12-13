@@ -35,16 +35,16 @@ const PersonalInfoForm = ({ formData, updateFormData, errors }: PersonalInfoForm
           placeholder="your.email@example.com" value={formData.email} error={errors.email}
           onChange={(v) => updateFormData({ email: v })} />
         <TextField id="phone" label="Phone Number" type="tel" required autoComplete="tel" inputMode="tel" maxLength={40}
-          placeholder="+254 712 345 678" value={formData.phone} error={errors.phone}
+          placeholder="Include your country code, starting with +" value={formData.phone} error={errors.phone}
           onChange={(v) => updateFormData({ phone: v })} />
       </div>
 
-      <TextField id="location" label="Location (City, Country)" autoComplete="address-level2" maxLength={150}
-        placeholder="Nairobi, Kenya" value={formData.location} error={errors.location}
+      <TextField id="location" label="Where are you based? (Country)" autoComplete="country-name" maxLength={150}
+        placeholder="Your country" value={formData.location} error={errors.location}
         onChange={(v) => updateFormData({ location: v })} />
 
       <TextField id="aboutYou" label="Tell us about yourself" multiline className="min-h-32" maxLength={2000}
-        placeholder="Share a bit about yourself, your background, and why you're interested in working with our agency..."
+        placeholder="A little about you, your content and what you're looking for in a management team."
         value={formData.aboutYou} error={errors.aboutYou}
         onChange={(v) => updateFormData({ aboutYou: v })} />
     </div>

@@ -16,12 +16,12 @@ const SuccessMessage = ({ onRestart }: SuccessMessageProps) => {
       </div>
       
       <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4" tabIndex={-1} ref={(el) => el?.focus()}>
-        Application Submitted!
+        Application received
       </h2>
       
       <p className="text-gray-600 mb-6">
-        Thank you for applying to join OuraNoir. We've received your application and will review it shortly. 
-        Our team will be in touch with you via email within 2-3 business days.
+        Thank you for applying to OuraNoir. A real person will read your application, and we'll reply by email
+        within 2–3 business days. If we think we can help, we'll invite you to a free intro call.
       </p>
       
       <div className="bg-gray-50 p-4 rounded-lg w-full mb-6">
@@ -49,7 +49,7 @@ const SuccessMessage = ({ onRestart }: SuccessMessageProps) => {
         </Button>
         
         <Button
-          className="flex-1 min-h-[44px] rounded-full bg-primary text-[#050709] font-bold hover:bg-[#050709] hover:text-[#D4A762]"
+          className="flex-1 min-h-[44px] rounded-full bg-primary text-[#050709] font-bold hover:bg-[#C29350]"
           onClick={onRestart}
         >
           Submit Another Application

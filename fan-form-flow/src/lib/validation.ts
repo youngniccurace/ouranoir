@@ -53,7 +53,7 @@ export function validateStep(step: number, data: FormData): FieldErrors {
     const digits = data.phone.replace(/\D/g, '');
     if (!len(data.phone)) e.phone = 'Please enter your phone number.';
     else if (!PHONE_RE.test(data.phone.trim()) || digits.length < 7 || digits.length > 15) {
-      e.phone = 'Please enter a valid phone number, including country code (e.g. +254 712 345 678).';
+      e.phone = 'Please enter a valid phone number, including your country code (starting with +).';
     }
     if (len(data.aboutYou) > 2000) e.aboutYou = 'Please keep this under 2,000 characters.';
   }

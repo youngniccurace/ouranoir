@@ -72,8 +72,8 @@ const PhotosForm = ({ formData, updateFormData, errors, setFieldError }: PhotosF
       <div className="space-y-2">
         <Label htmlFor="file-upload">Upload Photos<Required /></Label>
         <p id="file-upload-hint" className="text-sm text-gray-600">
-          Please upload 2-5 recent photos that represent your style. JPG, PNG, WEBP or HEIC; large photos are
-          automatically resized before upload.
+          Please upload 2–5 recent photos that show your style. Faceless creator? Photos of your content style are fine.
+          JPG, PNG, WEBP or HEIC; large photos are resized automatically.
         </p>
 
         <div className="mt-4 flex items-center justify-center w-full">
@@ -132,8 +132,8 @@ const PhotosForm = ({ formData, updateFormData, errors, setFieldError }: PhotosF
       <div className="space-y-2">
         <Label htmlFor="idVerification">ID Verification<Required /></Label>
         <p id="idVerification-hint" className="text-sm text-gray-600 mb-2">
-          Please upload a clear photo of your government-issued ID to verify that you are 18+ years old.
-          This will be kept confidential and used only for verification purposes.
+          Please upload a clear photo of your government-issued ID so we can confirm you're 18 or over.
+          It's kept confidential and used only for age verification.
         </p>
         <Input
           id="idVerification"

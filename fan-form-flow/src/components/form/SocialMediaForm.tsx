@@ -14,7 +14,7 @@ const SocialMediaForm = ({ formData, updateFormData, errors }: SocialMediaFormPr
     <p className="text-sm text-gray-600">All fields on this step are optional, but they help us understand your current audience.</p>
     <TextField id="instagram" label="Instagram Username" placeholder="@yourusername" maxLength={200}
       value={formData.instagram} error={errors.instagram} onChange={(v) => updateFormData({ instagram: v })} />
-    <TextField id="twitter" label="Twitter/X Username" placeholder="@yourusername" maxLength={200}
+    <TextField id="twitter" label="X (Twitter) Username" placeholder="@yourusername" maxLength={200}
       value={formData.twitter} error={errors.twitter} onChange={(v) => updateFormData({ twitter: v })} />
     <TextField id="tiktok" label="TikTok Username" placeholder="@yourusername" maxLength={200}
       value={formData.tiktok} error={errors.tiktok} onChange={(v) => updateFormData({ tiktok: v })} />

@@ -262,7 +262,7 @@ const ApplicationForm = () => {
                 {currentStep < STEPS.length - 1 && (
                   <Button
                     type="submit"
-                    className="min-h-[44px] bg-primary hover:bg-[#050709] hover:text-[#D4A762] text-[#050709] font-bold py-2 px-8 rounded-full"
+                    className="min-h-[44px] bg-primary hover:bg-[#C29350] text-[#050709] font-bold py-2 px-8 rounded-full"
                   >
                     Continue to {STEPS[currentStep + 1]}
                   </Button>

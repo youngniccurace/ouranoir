@@ -63,7 +63,7 @@ const SubmissionForm = ({
             </div>
             
             <div>
-              <p className="font-medium">Location:</p>
+              <p className="font-medium">Based in:</p>
               <p>{formData.location}</p>
             </div>
             
@@ -92,7 +92,7 @@ const SubmissionForm = ({
             <p className="font-medium">Social Media:</p>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-2 mt-1">
               {formData.instagram && <p>Instagram: {formData.instagram}</p>}
-              {formData.twitter && <p>Twitter: {formData.twitter}</p>}
+              {formData.twitter && <p>X: {formData.twitter}</p>}
               {formData.tiktok && <p>TikTok: {formData.tiktok}</p>}
               {formData.onlyfans && <p>OnlyFans: {formData.onlyfans}</p>}
             </div>
@@ -137,7 +137,7 @@ const SubmissionForm = ({
           />
           <div>
           <Label htmlFor="agreeContact" className="text-sm leading-relaxed">
-            I consent to being contacted by the agency team regarding my application and opportunities via email, phone, or message.
+            I agree to be contacted by the OuraNoir team about my application by email, phone or message.
           </Label>
             <FieldError id="agreeContact" message={errors.agreeContact} />
           </div>
@@ -172,7 +172,7 @@ const SubmissionForm = ({
       <Button
         type="submit"
         disabled={isSubmitting}
-        className="w-full bg-primary hover:bg-[#050709] hover:text-[#D4A762] text-[#050709] shadow-lg py-6 text-lg font-bold rounded-full mt-2 transition-colors"
+        className="w-full bg-primary hover:bg-[#C29350] text-[#050709] shadow-lg py-6 text-lg font-bold rounded-full mt-2 transition-colors"
       >
         {isSubmitting ? "Submitting your application…" : "Submit My Application"}
       </Button>

@@ -36,7 +36,7 @@ const ExperienceForm = ({ formData, updateFormData, errors }: ExperienceFormProp
             <SelectValue placeholder="Select your experience level" />
           </SelectTrigger>
           <SelectContent>
-            <SelectItem value="new">New to Content Creating</SelectItem>
+            <SelectItem value="new">Not launched yet</SelectItem>
             <SelectItem value="beginner">Beginner (0-6 months)</SelectItem>
             <SelectItem value="intermediate">Intermediate (6-12 months)</SelectItem>
             <SelectItem value="experienced">Experienced (1-2 years)</SelectItem>
@@ -82,8 +82,8 @@ const ExperienceForm = ({ formData, updateFormData, errors }: ExperienceFormProp
         <FieldError id="availability" message={errors.availability} />
       </div>
 
-      <TextField id="goalsOnPlatform" label="Your Goals on OnlyFans" multiline className="min-h-24" maxLength={2000}
-        placeholder="What are you hoping to achieve on OnlyFans? What are your income goals?"
+      <TextField id="goalsOnPlatform" label="Your goals" multiline className="min-h-24" maxLength={2000}
+        placeholder="What would you like to achieve in the next 6–12 months? Earnings, growth, more free time, a clearer brand…"
         value={formData.goalsOnPlatform} error={errors.goalsOnPlatform}
         onChange={(v) => updateFormData({ goalsOnPlatform: v })} />
     </div>

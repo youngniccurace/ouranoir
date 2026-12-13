@@ -49,14 +49,14 @@ OG_IMAGE_ALT = "OuraNoir - OnlyFans management agency. You create. We grow your 
 PAGES = [
     {
         "file": "index.html", "content": "index", "nav": "home", "path": "",
-        "title": "OuraNoir | Creator Management Agency for OnlyFans Creators & Agencies",
-        "description": "Creator-founded OnlyFans management with a 70+ person in-house team: strategy, 24/7 chatting, marketing and traffic. Written contracts, you own your account.",
+        "title": "OuraNoir | Creator-Founded OnlyFans Management",
+        "description": "Creator-founded OnlyFans management. An in-house team of 70+ handling management, chatting, marketing and traffic. Written terms, and your page stays yours.",
         "priority": "1.0",
     },
     {
         "file": "creators.html", "content": "creators", "nav": "creators", "path": "creators.html",
-        "title": "OnlyFans Creator Management | Grow Your Page | OuraNoir",
-        "description": "Management for OnlyFans creators: revenue optimization, marketing, 24/7 fan engagement and privacy protection. You keep full ownership. Apply in 5 minutes.",
+        "title": "For Creators | OuraNoir OnlyFans Management",
+        "description": "What it's like to work with OuraNoir: clear written terms, respect for your boundaries and an in-house team that handles the work so you can create.",
         "priority": "0.9",
     },
     {
@@ -86,13 +86,13 @@ PAGES = [
     {
         "file": "about.html", "content": "about", "nav": "about", "path": "about.html",
         "title": "About OuraNoir | A Creator-First Management Team",
-        "description": "Learn about OuraNoir, a creator-first OnlyFans management agency built on ownership, privacy, transparency and respect for your boundaries.",
+        "description": "OuraNoir is a creator-founded OnlyFans management agency with a 70+ person in-house team, built on ownership, privacy, transparency and respect for your boundaries.",
         "priority": "0.8",
     },
     {
         "file": "service.html", "content": "services", "nav": "services", "path": "service.html",
-        "title": "Services | Account Management, Growth & Fan Engagement | OuraNoir",
-        "description": "Account management, content strategy, 24/7 fan engagement, social media growth, promotion, branding, leak protection and reporting for OnlyFans creators.",
+        "title": "OnlyFans Management Services | OuraNoir",
+        "description": "Account management, chatting, content strategy, marketing, traffic, analytics and protection for OnlyFans creators, handled by one in-house team of 70+.",
         "priority": "0.9",
     },
     {
@@ -292,7 +292,7 @@ def footer() -> str:
                 <div class="footer-grid">
                     <div class="footer-brand">
                         <a href="index.html" aria-label="OuraNoir home"><svg class="logo-lockup logo-lockup-footer" role="img" aria-label="OuraNoir"><use href="img/logo.svg#logo-lockup"></use></svg></a>
-                        <p>Creator-founded management with a 70+ person in-house team: management, chatting, marketing and traffic under one roof, 24/7.</p>
+                        <p>Creator-founded OnlyFans management with a 70+ person in-house team: management, chatting, marketing and traffic under one roof.</p>
                         <ul class="footer-trust">
                             <li><i class="fas fa-file-signature"></i>Written contracts</li>
                             <li><i class="fas fa-key"></i>You own your account</li>
@@ -370,11 +370,11 @@ CTAS = {
                 <div class="cta-creator reveal">
                     <div class="cta-creator-copy">
                         <p class="section-eyebrow">Ready when you are</p>
-                        <h2 id="cta-title" class="cta-title">Let's grow your page <span class="text-primary">together.</span></h2>
-                        <p class="cta-lead">We only take on creators we believe in. Apply in about 5 minutes &mdash; it's free, confidential and there's no obligation.</p>
+                        <h2 id="cta-title" class="cta-title">Hand over the work. <span class="text-primary">Keep the control.</span></h2>
+                        <p class="cta-lead">Applications are reviewed personally. If we think we can help, we'll book an intro call. If we can't, we'll tell you.</p>
                         <div class="cta-action">
                             <a href="apply/" class="btn btn-primary btn-lg rounded-pill py-3 px-5">Start Your Application <i class="fas fa-arrow-right ps-2"></i></a>
-                            <span class="hand-note cta-note">free &amp; no obligation {{doodle:arrow-curve:cta-arrow}}</span>
+                            <span class="hand-note cta-note">free to apply {{doodle:arrow-curve:cta-arrow}}</span>
                         </div>
                         <ul class="cta-chips">
                             <li><i class="fas fa-file-signature"></i>Written contract</li>
@@ -592,6 +592,7 @@ Allow: /
 Disallow: /private/
 Disallow: /tools/
 Disallow: /fan-form-flow/
+Disallow: /brand-intelligence/
 Disallow: /scss/
 Disallow: /contact.php
 Disallow: /apply/process_form.php

@@ -53,7 +53,7 @@ cd tools && npm run serve    # http://127.0.0.1:8000 (needs PHP 8)
 
 ## Deploy
 
-Upload everything **except** `fan-form-flow/`, `tools/`, `scss/`, `deploy/` and any `node_modules/`
+Upload everything **except** `fan-form-flow/`, `tools/`, `scss/`, `deploy/`, `brand-intelligence/` and any `node_modules/`
 (they are also blocked by `.htaccess` if uploaded by mistake). The host needs PHP 8 with `fileinfo`.
 
 ## Dark mode and colour palettes

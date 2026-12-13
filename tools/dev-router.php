@@ -19,7 +19,7 @@ $notFound = static function () use ($root) {
 };
 
 if (preg_match('#(^|/)\.(?!well-known/)#', $path)
-    || preg_match('#^/(private|tools|fan-form-flow|scss|node_modules|deploy|css/vendor)(/|$)#', $path)
+    || preg_match('#^/(private|tools|fan-form-flow|scss|node_modules|deploy|brand-intelligence|css/vendor)(/|$)#', $path)
     || preg_match('#(README\.md|package(-lock)?\.json)$#', $path)) {
     return $notFound();
 }

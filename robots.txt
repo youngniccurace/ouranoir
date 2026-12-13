@@ -5,6 +5,7 @@ Allow: /
 Disallow: /private/
 Disallow: /tools/
 Disallow: /fan-form-flow/
+Disallow: /brand-intelligence/
 Disallow: /scss/
 Disallow: /contact.php
 Disallow: /apply/process_form.php

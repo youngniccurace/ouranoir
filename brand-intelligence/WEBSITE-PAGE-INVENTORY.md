@@ -1,5 +1,7 @@
 # Website Page Inventory
 
+> **Update (13 Dec 2026, after the audit):** Home, For Creators and Services were rewritten from the approved copy, using confirmed facts only: one shared process, no "24/7", no platform list, no 5-minute claim, softer founder wording (no "abuse"), and the founder's oversight role (F-08) added. The Services page now lists 7 services. Sections below describe the pre-rewrite version of those three pages.
+
 ## Technology & structure
 
 | | |

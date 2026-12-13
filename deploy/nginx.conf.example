@@ -28,7 +28,7 @@ server {
 
     # Never serve source, secrets, storage or dotfiles
     location ~ /\.(?!well-known/) { return 404; }
-    location ~ ^/(private|tools|fan-form-flow|scss|node_modules|deploy|css/vendor)(/|$) { return 404; }
+    location ~ ^/(private|tools|fan-form-flow|scss|node_modules|deploy|brand-intelligence|css/vendor)(/|$) { return 404; }
     location ~ (README\.md|package(-lock)?\.json)$ { return 404; }
 
     location = /book.html { return 301 /apply/; }

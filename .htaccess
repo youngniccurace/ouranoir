@@ -26,7 +26,7 @@ ErrorDocument 403 /404.html
 
     # --- Never serve source code, secrets, storage or dotfiles (.git, .env ...) ----
     RewriteRule (^|/)\.(?!well-known/) - [R=404,L]
-    RewriteRule ^(private|tools|fan-form-flow|scss|node_modules|deploy|css/vendor)(/|$) - [R=404,L]
+    RewriteRule ^(private|tools|fan-form-flow|scss|node_modules|deploy|brand-intelligence|css/vendor)(/|$) - [R=404,L]
     RewriteRule (^|/)(README\.md|package(-lock)?\.json|composer\.(json|lock))$ - [R=404,L]
 
     # --- Old URLs ------------------------------------------------------------------

@@ -3828,3 +3828,68 @@ body {
     padding: .2rem 0;
     min-height: 24px;
 }
+
+/* --- Light footer (light mode only; dark mode keeps the Midnight footer) --- */
+html:not([data-theme="dark"]) .site-footer {
+    --logo-ink: #050709;
+    --logo-oura: #A97A31;
+    --logo-spark: #1E9BD7;
+    background: linear-gradient(180deg, #FFFCF8 0%, #F3FAFE 100%);
+    border-top: 1px solid rgba(212, 167, 98, .45);
+    color: #3E4A57;
+}
+
+html:not([data-theme="dark"]) .footer-brand p,
+html:not([data-theme="dark"]) .footer-legal {
+    color: #3E4A57;
+}
+
+html:not([data-theme="dark"]) .footer-trust li {
+    color: var(--ink);
+}
+
+html:not([data-theme="dark"]) .footer-trust .icon {
+    color: #A97A31;
+}
+
+html:not([data-theme="dark"]) .footer-col h2 {
+    color: #0B6A99;
+}
+
+html:not([data-theme="dark"]) .footer-col li a,
+html:not([data-theme="dark"]) .footer-legal-links a,
+html:not([data-theme="dark"]) .footer-legal-links .link-button {
+    color: #2B3540 !important;
+}
+
+html:not([data-theme="dark"]) .footer-col li a:hover,
+html:not([data-theme="dark"]) .footer-legal-links a:hover {
+    color: #0B6A99 !important;
+}
+
+html:not([data-theme="dark"]) .footer-col .footer-apply {
+    color: #8F6526 !important;
+}
+
+html:not([data-theme="dark"]) .footer-social {
+    border-color: rgba(5, 7, 9, .15);
+    color: var(--ink) !important;
+}
+
+html:not([data-theme="dark"]) .footer-bottom {
+    border-top-color: rgba(5, 7, 9, .1);
+}
+
+html:not([data-theme="dark"]) .site-footer .template-credit,
+html:not([data-theme="dark"]) .site-footer .template-credit a {
+    color: #5B6470 !important;
+}
+
+html:not([data-theme="dark"]) .site-footer a:focus-visible,
+html:not([data-theme="dark"]) .site-footer button:focus-visible {
+    outline-color: #0B6A99;
+}
+
+.site-footer {
+    margin-top: 3rem;
+}
